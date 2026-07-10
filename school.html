@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Study Budy</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f8ff;
+    color:#333;
+}
+
+header{
+    background:#4A90E2;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+nav{
+    margin-top:10px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-weight:bold;
+}
+
+.hero{
+    text-align:center;
+    padding:60px 20px;
+}
+
+.hero h2{
+    font-size:40px;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:18px;
+    margin-bottom:25px;
+}
+
+button{
+    background:#4A90E2;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:#357ABD;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    padding:40px 0;
+}
+
+.cards{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+
+.card{
+    background:white;
+    width:250px;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 5px 10px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card h3{
+    color:#4A90E2;
+    margin-bottom:10px;
+}
+
+.quote{
+    background:#4A90E2;
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+    margin-top:40px;
+}
+
+footer{
+    text-align:center;
+    background:#222;
+    color:white;
+    padding:15px;
+    margin-top:40px;
+}
+
+@media(max-width:768px){
+.cards{
+flex-direction:column;
+align-items:center;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>📚 Study Budy</h1>
+<p>Your Learning Partner</p>
+
+<nav>
+<a href="#">Home</a>
+<a href="#subjects">Subjects</a>
+<a href="#tips">Study Tips</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<h2>Learn Smarter, Not Harder</h2>
+<p>Study Budy helps students stay organized, motivated, and successful.</p>
+
+<button onclick="showTip()">Get Today's Study Tip</button>
+
+<p id="tip" style="margin-top:20px;font-weight:bold;"></p>
+</section>
+
+<section class="container" id="subjects">
+
+<h2 style="text-align:center;margin-bottom:30px;">
+Popular Subjects
+</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>📖 English</h3>
+<p>Improve grammar, vocabulary, reading, and writing skills.</p>
+</div>
+
+<div class="card">
+<h3>➗ Mathematics</h3>
+<p>Practice algebra, geometry, and problem-solving every day.</p>
+</div>
+
+<div class="card">
+<h3>🔬 Science</h3>
+<p>Explore biology, chemistry, physics, and experiments.</p>
+</div>
+
+<div class="card">
+<h3>💻 Computer</h3>
+<p>Learn HTML, CSS, JavaScript, and programming basics.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="container" id="tips">
+
+<h2 style="text-align:center;margin-bottom:30px;">
+Study Tips
+</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>⏰ Manage Time</h3>
+<p>Create a daily study schedule and follow it consistently.</p>
+</div>
+
+<div class="card">
+<h3>📝 Take Notes</h3>
+<p>Writing notes helps improve memory and understanding.</p>
+</div>
+
+<div class="card">
+<h3>🎯 Stay Focused</h3>
+<p>Study for 25 minutes and take a 5-minute break.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="quote">
+<h2>"Success is the sum of small efforts repeated every day."</h2>
+</section>
+
+<footer id="contact">
+<p>Study Budy © 2026 | Made for Students ❤️</p>
+</footer>
+
+<script>
+
+function showTip(){
+
+const tips=[
+"Review your notes every evening.",
+"Study for 25 minutes, then take a 5-minute break.",
+"Practice instead of memorizing.",
+"Sleep at least 8 hours before an exam.",
+"Teach someone else what you've learned."
+];
+
+let random=Math.floor(Math.random()*tips.length);
+
+document.getElementById("tip").innerHTML=tips[random];
+
+}
+
+</script>
+
+</body>
+</html>
